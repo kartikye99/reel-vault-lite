@@ -126,7 +126,7 @@ export default function HomePage() {
           {[
             { n: '01', t: 'Choose a Bundle', d: 'Pick from affordable vertical video packs starting at ₹19 and watch the sample preview.' },
             { n: '02', t: 'Pay via UPI / Card', d: 'Quick guest checkout with just your email — verified securely by Razorpay.' },
-            { n: '03', t: 'Open Google Drive', d: 'Your private Drive link unlocks immediately after payment so you can download clips anytime.' },
+            { n: '03', t: 'Get Your Videos', d: 'Your video bundle unlocks immediately after payment so you can download clips anytime.' },
           ].map((s) => (
             <div key={s.n} className="glass-card p-6">
               <div className="w-10 h-10 rounded-xl bg-violet-500/20 border border-violet-500/30 text-violet-300 font-bold text-sm flex items-center justify-center mb-4">{s.n}</div>

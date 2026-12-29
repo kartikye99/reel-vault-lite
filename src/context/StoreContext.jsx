@@ -6,8 +6,8 @@ const StoreContext = createContext(null);
 const FALLBACK = {
   storeName: 'ReelVault',
   supportEmail: 'support@reelvault.in',
-  instagramHandle: '@reelvault.in',
-  instagramUrl: 'https://instagram.com/reelvault.in',
+  instagramHandle: '@dadishortstoriz',
+  instagramUrl: 'https://www.instagram.com/dadishortstoriz/',
   heroHeadline: 'Premium Video Collections at Affordable Prices',
   heroSubheadline:
     'Starting at just ₹19. Pay securely via UPI and get instant Google Drive access to curated HD vertical video bundles.',

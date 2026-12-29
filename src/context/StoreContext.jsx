@@ -5,7 +5,7 @@ const StoreContext = createContext(null);
 
 const FALLBACK = {
   storeName: 'ReelVault',
-  supportEmail: 'support@reelvault.in',
+  supportEmail: 'kartikyesaini2@gmail.com',
   instagramHandle: '@dadishortstoriz',
   instagramUrl: 'https://www.instagram.com/dadishortstoriz/',
   heroHeadline: 'Premium Video Collections at Affordable Prices',

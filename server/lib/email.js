@@ -12,7 +12,7 @@ function getResend() {
 const esc = (s) =>
   String(s || '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 
-export async function sendDriveAccessEmail({ order, driveUrl, storeName = 'ReelVault', supportEmail = 'support@reelvault.in' }) {
+export async function sendDriveAccessEmail({ order, driveUrl, storeName = 'ReelVault', supportEmail = 'kartikyesaini2@gmail.com' }) {
   const client = getResend();
   if (!client) return { sent: false, reason: 'EMAIL_NOT_CONFIGURED' };
 

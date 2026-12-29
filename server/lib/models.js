@@ -109,7 +109,7 @@ const settingsSchema = new mongoose.Schema(
     key: { type: String, unique: true, default: 'default' },
     storeName: { type: String, default: 'ReelVault', trim: true },
     tagline: { type: String, default: 'Curated Video Bundles via Google Drive', trim: true },
-    supportEmail: { type: String, default: 'support@reelvault.in', trim: true },
+    supportEmail: { type: String, default: 'kartikyesaini2@gmail.com', trim: true },
     instagramHandle: { type: String, default: '@dadishortstoriz', trim: true },
     instagramUrl: { type: String, default: 'https://www.instagram.com/dadishortstoriz/', trim: true },
     heroHeadline: { type: String, default: 'Premium Video Collections at Affordable Prices', trim: true },

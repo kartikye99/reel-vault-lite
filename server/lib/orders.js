@@ -61,7 +61,7 @@ export async function finalizePaidOrder({ orderId, razorpayOrderId, razorpayPaym
       order,
       driveUrl: order.driveUrl,
       storeName: settings?.storeName || 'ReelVault',
-      supportEmail: settings?.supportEmail || 'support@reelvault.in',
+      supportEmail: settings?.supportEmail || 'kartikyesaini2@gmail.com',
     });
     if (mail.sent) {
       order.emailSent = true;

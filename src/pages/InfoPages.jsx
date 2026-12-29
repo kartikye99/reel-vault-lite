@@ -49,7 +49,8 @@ export default function InfoPages({ type = 'faq' }) {
       <div className="glass-card p-6 sm:p-8 space-y-4 text-sm text-zinc-300 leading-relaxed">
         {doc.body.map((p, i) => <p key={i}>{p}</p>)}
         <p className="pt-4 border-t border-white/[0.08] text-xs text-zinc-400">
-          Support: <a href={`mailto:${settings.supportEmail}`} className="text-violet-300 underline">{settings.supportEmail}</a>
+          Operated by <strong className="text-zinc-200">Kartikye Saini</strong> • Support:{' '}
+          <a href={`mailto:${settings.supportEmail}`} className="text-violet-300 underline">{settings.supportEmail}</a>
         </p>
       </div>
     </div>

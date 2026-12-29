@@ -100,17 +100,18 @@ export function StoreLayout() {
             </ul>
           </div>
           <div className="space-y-2.5 text-sm text-zinc-400">
-            <h4 className="text-xs font-bold uppercase tracking-widest text-zinc-300 mb-3">Connect</h4>
-            <a href={`mailto:${settings.supportEmail}`} className="flex items-center gap-2 hover:text-white"><Mail className="w-4 h-4 text-violet-400" /> {settings.supportEmail}</a>
+            <h4 className="text-xs font-bold uppercase tracking-widest text-zinc-300 mb-3">Connect & Support</h4>
+            <p className="text-xs text-zinc-300 font-semibold">Owner: Kartikye Saini</p>
+            <a href={`mailto:${settings.supportEmail}`} className="flex items-center gap-2 hover:text-white"><Mail className="w-4 h-4 text-violet-400 shrink-0" /> <span className="truncate">{settings.supportEmail}</span></a>
             {settings.instagramUrl && (
               <a href={settings.instagramUrl} target="_blank" rel="noreferrer" className="flex items-center gap-2 hover:text-pink-300">
-                <Instagram className="w-4 h-4 text-pink-400" /> {settings.instagramHandle}
+                <Instagram className="w-4 h-4 text-pink-400 shrink-0" /> {settings.instagramHandle}
               </a>
             )}
           </div>
         </div>
         <div className="border-t border-white/[0.06] py-5 text-center text-xs text-zinc-500">
-          © {new Date().getFullYear()} {settings.storeName} • Instant Google Drive delivery in INR
+          © {new Date().getFullYear()} {settings.storeName} • Operated by Kartikye Saini • Instant Google Drive delivery in INR
         </div>
       </footer>
     </div>

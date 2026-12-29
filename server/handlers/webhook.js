@@ -1,8 +1,8 @@
-import { connectDB } from './_lib/db.js';
-import { Order } from './_lib/models.js';
-import { verifyWebhookSignature } from './_lib/razorpay.js';
-import { finalizePaidOrder } from './_lib/orders.js';
-import { readRawBody, sendJson, sendError, HttpError } from './_lib/http.js';
+import { connectDB } from '../lib/db.js';
+import { Order } from '../lib/models.js';
+import { verifyWebhookSignature } from '../lib/razorpay.js';
+import { finalizePaidOrder } from '../lib/orders.js';
+import { readRawBody, sendJson, sendError, HttpError } from '../lib/http.js';
 
 export const config = {
   api: {

@@ -1,8 +1,8 @@
 import { z } from 'zod';
-import { connectDB } from '../_lib/db.js';
-import { Coupon } from '../_lib/models.js';
-import { requireAdmin } from '../_lib/auth.js';
-import { parseJsonBody, sendJson, sendError, HttpError } from '../_lib/http.js';
+import { connectDB } from '../../lib/db.js';
+import { Coupon } from '../../lib/models.js';
+import { requireAdmin } from '../../lib/auth.js';
+import { parseJsonBody, sendJson, sendError, HttpError } from '../../lib/http.js';
 
 const schema = z.object({
   code: z.string().trim().min(3).max(30).transform((v) => v.toUpperCase()),

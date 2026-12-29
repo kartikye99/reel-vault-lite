@@ -1,7 +1,7 @@
 import { z } from 'zod';
-import { connectDB } from './_lib/db.js';
-import { Inquiry } from './_lib/models.js';
-import { parseJsonBody, sendJson, sendError, HttpError } from './_lib/http.js';
+import { connectDB } from '../lib/db.js';
+import { Inquiry } from '../lib/models.js';
+import { parseJsonBody, sendJson, sendError, HttpError } from '../lib/http.js';
 
 const schema = z.object({
   name: z.string().trim().min(2).max(100),

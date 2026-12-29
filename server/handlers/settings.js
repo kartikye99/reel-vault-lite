@@ -1,7 +1,7 @@
-import { connectDB } from './_lib/db.js';
-import { getOrCreateSettings } from './_lib/models.js';
-import { env } from './_lib/env.js';
-import { sendJson, sendError } from './_lib/http.js';
+import { connectDB } from '../lib/db.js';
+import { getOrCreateSettings } from '../lib/models.js';
+import { env } from '../lib/env.js';
+import { sendJson, sendError } from '../lib/http.js';
 
 export default async function handler(req, res) {
   try {

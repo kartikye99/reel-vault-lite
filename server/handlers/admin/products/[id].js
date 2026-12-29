@@ -1,8 +1,8 @@
 import slugify from 'slugify';
-import { connectDB } from '../../_lib/db.js';
-import { Product } from '../../_lib/models.js';
-import { requireAdmin } from '../../_lib/auth.js';
-import { parseJsonBody, sendJson, sendError, HttpError } from '../../_lib/http.js';
+import { connectDB } from '../../../lib/db.js';
+import { Product } from '../../../lib/models.js';
+import { requireAdmin } from '../../../lib/auth.js';
+import { parseJsonBody, sendJson, sendError, HttpError } from '../../../lib/http.js';
 
 export default async function handler(req, res) {
   try {

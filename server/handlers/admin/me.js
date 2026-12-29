@@ -1,6 +1,6 @@
-import { connectDB } from '../_lib/db.js';
-import { requireAdmin } from '../_lib/auth.js';
-import { sendJson, sendError } from '../_lib/http.js';
+import { connectDB } from '../../lib/db.js';
+import { requireAdmin } from '../../lib/auth.js';
+import { sendJson, sendError } from '../../lib/http.js';
 
 export default async function handler(req, res) {
   try {

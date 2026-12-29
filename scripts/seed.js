@@ -1,8 +1,8 @@
 import bcrypt from 'bcryptjs';
 import slugify from 'slugify';
-import { connectDB } from '../api/_lib/db.js';
-import { env } from '../api/_lib/env.js';
-import { User, Product, Coupon, getOrCreateSettings } from '../api/_lib/models.js';
+import { connectDB } from '../server/lib/db.js';
+import { env } from '../server/lib/env.js';
+import { User, Product, Coupon, getOrCreateSettings } from '../server/lib/models.js';
 
 const SAMPLE_PRODUCTS = [
   {

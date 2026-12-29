@@ -1,10 +1,10 @@
 import { z } from 'zod';
-import { connectDB } from './_lib/db.js';
-import { Product, Order } from './_lib/models.js';
-import { calculateDiscount } from './_lib/orders.js';
-import { createRazorpayOrder } from './_lib/razorpay.js';
-import { env } from './_lib/env.js';
-import { parseJsonBody, sendJson, sendError, HttpError, generateOrderId } from './_lib/http.js';
+import { connectDB } from '../lib/db.js';
+import { Product, Order } from '../lib/models.js';
+import { calculateDiscount } from '../lib/orders.js';
+import { createRazorpayOrder } from '../lib/razorpay.js';
+import { env } from '../lib/env.js';
+import { parseJsonBody, sendJson, sendError, HttpError, generateOrderId } from '../lib/http.js';
 
 const schema = z.object({
   productId: z.string().trim().min(1, 'Product is required'),

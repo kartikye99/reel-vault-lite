@@ -1,7 +1,7 @@
-import { connectDB } from '../_lib/db.js';
-import { Product } from '../_lib/models.js';
-import { calculateDiscount } from '../_lib/orders.js';
-import { parseJsonBody, sendJson, sendError, HttpError } from '../_lib/http.js';
+import { connectDB } from '../../lib/db.js';
+import { Product } from '../../lib/models.js';
+import { calculateDiscount } from '../../lib/orders.js';
+import { parseJsonBody, sendJson, sendError, HttpError } from '../../lib/http.js';
 
 export default async function handler(req, res) {
   try {

@@ -1,9 +1,9 @@
 import slugify from 'slugify';
 import { z } from 'zod';
-import { connectDB } from '../_lib/db.js';
-import { Product } from '../_lib/models.js';
-import { requireAdmin } from '../_lib/auth.js';
-import { parseJsonBody, sendJson, sendError, HttpError } from '../_lib/http.js';
+import { connectDB } from '../../lib/db.js';
+import { Product } from '../../lib/models.js';
+import { requireAdmin } from '../../lib/auth.js';
+import { parseJsonBody, sendJson, sendError, HttpError } from '../../lib/http.js';
 
 const productSchema = z.object({
   title: z.string().trim().min(2).max(140),

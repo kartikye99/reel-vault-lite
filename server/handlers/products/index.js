@@ -1,6 +1,6 @@
-import { connectDB } from '../_lib/db.js';
-import { Product } from '../_lib/models.js';
-import { sendJson, sendError, escapeRegex } from '../_lib/http.js';
+import { connectDB } from '../../lib/db.js';
+import { Product } from '../../lib/models.js';
+import { sendJson, sendError, escapeRegex } from '../../lib/http.js';
 
 export default async function handler(req, res) {
   try {
